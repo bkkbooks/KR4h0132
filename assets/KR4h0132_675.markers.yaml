@@ -30,6 +30,7 @@ markers:
   - {type: line-break, offset: 21, content: '', id: KR4h0132_WYG_675-1a05}
   - {type: indent, offset: 21, content: 　　, id: KR4h0132_krp_675-bkkind5}
   - {type: punctuation, offset: 32, content: (, id: KR4h0132_krp_675-bkkpn1}
+  - {type: voice, offset: 32, length: 4, name: note, id: n1}
   - {type: substitution, offset: 35, original: 頫, replacement: 俯, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17160}}
   - {type: punctuation, offset: 36, content: /, id: KR4h0132_krp_675-bkkpn2}
   - {type: punctuation, offset: 36, content: ), id: KR4h0132_krp_675-bkkpn3}
@@ -324,6 +325,7 @@ markers:
   - {type: line-break, offset: 1252, content: '', id: KR4h0132_WYG_675-5a01}
   - {type: indent, offset: 1252, content: 　　, id: KR4h0132_krp_675-bkkind6}
   - {type: punctuation, offset: 1262, content: (, id: KR4h0132_krp_675-bkkpn4}
+  - {type: voice, offset: 1262, length: 3, name: note, id: n2}
   - {type: punctuation, offset: 1265, content: /, id: KR4h0132_krp_675-bkkpn5}
   - {type: punctuation, offset: 1265, content: ), id: KR4h0132_krp_675-bkkpn6}
   - {type: 'kr:newline', offset: 1265, content: '
@@ -569,6 +571,7 @@ markers:
   - {type: line-break, offset: 2240, content: '', id: KR4h0132_WYG_675-8a01}
   - {type: indent, offset: 2240, content: 　　, id: KR4h0132_krp_675-bkkind7}
   - {type: punctuation, offset: 2249, content: (, id: KR4h0132_krp_675-bkkpn7}
+  - {type: voice, offset: 2249, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 2251, content: /, id: KR4h0132_krp_675-bkkpn8}
   - {type: punctuation, offset: 2251, content: ), id: KR4h0132_krp_675-bkkpn9}
   - {type: 'kr:newline', offset: 2251, content: '
@@ -902,4 +905,4 @@ markers:
 
       ', id: KR4h0132_krp_675-bkkkrnewl396}
   back: []
-hash: sha256:28603b6532b30e78b4ced7c8879ea1ca4170566b45873438d39a57671c04ee49
+hash: sha256:3e03fe41bb2269b96105a0596941f4b61dcb07a113d27c52c1b338f6e3f37953

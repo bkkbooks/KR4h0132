@@ -44,6 +44,7 @@ markers:
   - {type: line-break, offset: 78, content: '', id: KR4h0132_WYG_639-1a08}
   - {type: indent, offset: 78, content: 　　, id: KR4h0132_WYG_639-bkkind8}
   - {type: punctuation, offset: 81, content: (, id: KR4h0132_WYG_639-bkkpn1}
+  - {type: voice, offset: 81, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 85, content: /, id: KR4h0132_WYG_639-bkkpn2}
   - {type: punctuation, offset: 85, content: ), id: KR4h0132_WYG_639-bkkpn3}
   - {type: 'kr:newline', offset: 85, content: '
@@ -308,6 +309,7 @@ markers:
   - {type: line-break, offset: 898, content: '', id: KR4h0132_WYG_639-4b03}
   - {type: indent, offset: 898, content: 　　, id: KR4h0132_WYG_639-bkkind37}
   - {type: punctuation, offset: 901, content: (, id: KR4h0132_WYG_639-bkkpn4}
+  - {type: voice, offset: 901, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 903, content: /, id: KR4h0132_WYG_639-bkkpn5}
   - {type: punctuation, offset: 903, content: ), id: KR4h0132_WYG_639-bkkpn6}
   - {type: 'kr:newline', offset: 903, content: '
@@ -739,9 +741,11 @@ markers:
   - {type: line-break, offset: 2421, content: '', id: KR4h0132_WYG_639-9b02}
   - {type: indent, offset: 2421, content: 　, id: KR4h0132_WYG_639-bkkind108}
   - {type: punctuation, offset: 2422, content: (, id: KR4h0132_WYG_639-bkkpn7}
+  - {type: voice, offset: 2422, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 2424, content: /, id: KR4h0132_WYG_639-bkkpn8}
   - {type: punctuation, offset: 2426, content: ), id: KR4h0132_WYG_639-bkkpn9}
   - {type: punctuation, offset: 2435, content: (, id: KR4h0132_WYG_639-bkkpn10}
+  - {type: voice, offset: 2435, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 2437, content: /, id: KR4h0132_WYG_639-bkkpn11}
   - {type: punctuation, offset: 2439, content: ), id: KR4h0132_WYG_639-bkkpn12}
   - {type: 'kr:newline', offset: 2445, content: '
@@ -1256,6 +1260,7 @@ markers:
   - {type: line-break, offset: 3870, content: '', id: KR4h0132_WYG_639-15a08}
   - {type: indent, offset: 3870, content: 　　, id: KR4h0132_WYG_639-bkkind196}
   - {type: punctuation, offset: 3873, content: (, id: KR4h0132_WYG_639-bkkpn13}
+  - {type: voice, offset: 3873, length: 4, name: note, id: n5}
   - {type: punctuation, offset: 3877, content: /, id: KR4h0132_WYG_639-bkkpn14}
   - {type: punctuation, offset: 3877, content: ), id: KR4h0132_WYG_639-bkkpn15}
   - {type: 'kr:newline', offset: 3877, content: '
@@ -1520,6 +1525,7 @@ markers:
   - {type: line-break, offset: 4690, content: '', id: KR4h0132_WYG_639-18b03}
   - {type: indent, offset: 4690, content: 　　, id: KR4h0132_WYG_639-bkkind225}
   - {type: punctuation, offset: 4693, content: (, id: KR4h0132_WYG_639-bkkpn16}
+  - {type: voice, offset: 4693, length: 2, name: note, id: n6}
   - {type: punctuation, offset: 4695, content: /, id: KR4h0132_WYG_639-bkkpn17}
   - {type: punctuation, offset: 4695, content: ), id: KR4h0132_WYG_639-bkkpn18}
   - {type: 'kr:newline', offset: 4695, content: '
@@ -1951,9 +1957,11 @@ markers:
   - {type: line-break, offset: 6213, content: '', id: KR4h0132_WYG_639-23b02}
   - {type: indent, offset: 6213, content: 　, id: KR4h0132_WYG_639-bkkind296}
   - {type: punctuation, offset: 6214, content: (, id: KR4h0132_WYG_639-bkkpn19}
+  - {type: voice, offset: 6214, length: 4, name: note, id: n7}
   - {type: punctuation, offset: 6216, content: /, id: KR4h0132_WYG_639-bkkpn20}
   - {type: punctuation, offset: 6218, content: ), id: KR4h0132_WYG_639-bkkpn21}
   - {type: punctuation, offset: 6227, content: (, id: KR4h0132_WYG_639-bkkpn22}
+  - {type: voice, offset: 6227, length: 4, name: note, id: n8}
   - {type: punctuation, offset: 6229, content: /, id: KR4h0132_WYG_639-bkkpn23}
   - {type: punctuation, offset: 6231, content: ), id: KR4h0132_WYG_639-bkkpn24}
   - {type: 'kr:newline', offset: 6237, content: '
@@ -2424,4 +2432,4 @@ markers:
 
       ', id: KR4h0132_WYG_639-bkkkrnewl504}
   back: []
-hash: sha256:b4c7f446451283eebc6b181a7b84b884b108957f9074eebd950544a2a5df563a
+hash: sha256:6b060c2b14b6328d2e23f5bcd4a81b9a79e6a3c5ccc0e07dce8bf6a42c6dd8ac
